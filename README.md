@@ -1,0 +1,5 @@
+This repository contains simple and clear examples of 20 important JavaScript array methods. It is made for beginners who want to understand how arrays work in JavaScript with real and easy examples. Each method is written with clean code and commented output so that anyone can read, practice, and learn without confusion.
+The repository covers commonly used methods such as map, filter, reduce, forEach, sort, concat, every, some, includes, join, find, findIndex, indexOf, fill, slice, reverse, push, pop, shift, and unshift. These methods are very useful in daily JavaScript programming and are often used in web development projects.
+Each example shows how the method works and what output it gives. This helps learners understand both the logic and the result. Some methods modify the original array, while others return a new array, and this difference is also shown clearly.
+This repository is helpful for students, beginners, and anyone revising JavaScript basics. You can run the code in the browser console or any JavaScript environment. Feel free to clone, practice, and improve your skills using these examples.
+Happy Coding! 🚀
